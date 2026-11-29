@@ -20,3 +20,14 @@ footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 16px 4
 .doc .card{padding:28px}
 .doc h2{font-size:19px;margin:26px 0 8px}
 .doc li{margin:6px 0}
+.toc{columns:2;column-gap:28px;padding-left:18px;margin:8px 0 0}
+.toc li{margin:4px 0;font-size:14.5px}
+@media (max-width:560px){.toc{columns:1}}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:#DCFCE7;color:#166534}
+.pill.ad{background:#FEF3C7;color:#92400E}
+.summary{background:linear-gradient(135deg,#EFF6FF,#EEF2FF);border:1px solid #C7D2FE;border-radius:18px;padding:16px 18px;margin:6px 0 4px}
+@media (prefers-color-scheme:dark){.summary{background:#111a33;border-color:#253056}.pill{background:#14532d;color:#bbf7d0}.pill.ad{background:#78350f;color:#fde68a}}
+.doc h2{scroll-margin-top:16px}
